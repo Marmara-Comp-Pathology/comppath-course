@@ -6,6 +6,7 @@ project:
     - getting-started.qmd
     - about.qmd
     - lessons/*/lesson.ipynb
+    - lessons/*/lesson.qmd
     - lessons/*/checkpoint.md
 
 # Notebooks are committed with outputs cleared and are never executed when the site is built.
@@ -38,6 +39,12 @@ website:
     contents:
       - href: getting-started.qmd
         text: Getting started
+      - section: "0. How machines learn"
+        contents:
+          - text: "Lesson"
+            href: lessons/00-how-machines-learn/lesson.qmd
+          - text: "Checkpoint"
+            href: lessons/00-how-machines-learn/checkpoint.md
       - section: "1. Your first model"
         contents:
           - text: "Lesson"

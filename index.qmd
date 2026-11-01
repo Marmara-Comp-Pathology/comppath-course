@@ -35,6 +35,7 @@ An independent, volunteer project of the Marmara Pathology Community, an informa
 
 | # | Lesson | What you will do |
 |---|--------|------------------|
+| 0 | [How machines learn](lessons/00-how-machines-learn/lesson.qmd) | Watch an AI learn to drive in a racing game, and see what that teaches us about AI in pathology. No code |
 | 1 | [Your first model](lessons/01-first-model/lesson.ipynb) | Train a tumor versus normal patch classifier on PatchCamelyon, without writing code |
 | 2 | [Inside a digital slide](lessons/02-inside-a-slide/lesson.ipynb) 🚧 | Whole slide images, scanners, formats; annotation and a pixel classifier in QuPath |
 | 3 | [Just enough Python](lessons/03-just-enough-python/lesson.ipynb) 🚧 | Read lesson 1's notebook line by line |

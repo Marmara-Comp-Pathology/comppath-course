@@ -1,0 +1,221 @@
+---
+title: "Lesson 0: How machines learn"
+subtitle: "Before we start: a racing game, three videos, and what they teach us about AI"
+---
+
+Before we touch a single slide, let's watch a computer learn something from scratch.
+
+The videos in this lesson are made by Yosh, who spent years teaching an AI to drive in the racing game Trackmania.
+You do not need to know anything about games, cars or computers. Just watch the AI try, fail, improve, and sometimes surprise its own creator.
+Almost everything you see here will come back later in the course, with slides instead of race tracks.
+
+**What you need:** only this page. No account, no code, no installation.
+
+**Time:** about 40 minutes of video, plus a few minutes of reading between the parts.
+
+**How this page works:** we only show the parts of each video that matter for this course.
+Each player below starts and stops at the right moment. You do not need to watch the full videos.
+Between the parts, a short note tells you what you skipped and what to look for next.
+
+## Video 1: Learning to drive from scratch
+
+The first video is our introduction. An AI starts without knowing anything and slowly learns to drive.
+
+### Part 1: What the AI sees
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=0&end=125&rel=0" title="Video 1, part 1" loading="lazy" allowfullscreen></iframe>
+</div>
+
+**Look for:** the AI does not see the road the way you do. It only receives a few numbers (its speed, where it is on the road, what is ahead), and something inside it, a *neural network*, turns those numbers into a decision: turn left, turn right, go straight.
+
+Next, Yosh describes a few ways of teaching the AI. We skip that part.
+All you need to know is that the AI collects **points** for going far and fast, and loses them for going the wrong way. Its only aim is to collect as many points as possible.
+
+### Part 2: At the start, it knows nothing
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=235&end=287&rel=0" title="Video 1, part 2" loading="lazy" allowfullscreen></iframe>
+</div>
+
+**Look for:** the cars move completely at random. This is what an AI looks like before it has learned anything: its first answers are pure chance.
+
+We skip the next part, which explains the method in technical detail.
+
+### Part 3: Many, many attempts
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=391&end=464&rel=0" title="Video 1, part 3" loading="lazy" allowfullscreen></iframe>
+</div>
+
+**Look for:** after more than 20,000 attempts, the AI drives carefully but still falls. Learning takes a very large number of tries. Slow progress at the start is normal.
+
+### Part 4: Learning by heart
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=483&end=800&rel=0" title="Video 1, part 4" loading="lazy" allowfullscreen></iframe>
+</div>
+
+This is the most important part of the first video. Watch it carefully.
+
+**Look for:**
+
+- The AI masters the first turns but gets lost on the long straight roads that come later. It practised the same first turns so often that it **learned them by heart**, and it cannot cope with something new. People who build AI call this *overfitting*.
+- The fix is **variety**: every attempt now starts at a random place on the track, so the AI meets many different situations.
+- Yosh starts testing the AI on a normal race that it **did not train on**. That is the only honest way to know if it really learned.
+- At the end, he drives the track himself to compare. The AI finishes, but a human is still faster.
+
+### Part 5: A road it has never seen
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=898&end=971&rel=0" title="Video 1, part 5" loading="lazy" allowfullscreen></iframe>
+</div>
+
+**Look for:** the AI can drive on grass and dirt, which it has never seen during training, because the shape of the road is familiar.
+
+## Video 2: Beating its creator
+
+In the second video, the AI gets good enough to beat Yosh himself. The tracks are simple and built for testing: a controlled setting, not a real race.
+
+### Part 1: The goal
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/Dw3BZ6O_8LY?start=0&end=54&rel=0" title="Video 2, part 1" loading="lazy" allowfullscreen></iframe>
+</div>
+
+Next, Yosh explains again how the AI learns. You already know this from the first video:
+it receives a few numbers, starts out knowing nothing, collects points, and slowly improves through trial and error. We skip it.
+
+### Part 2: When nothing works
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/Dw3BZ6O_8LY?start=177&end=389&rel=0" title="Video 2, part 2" loading="lazy" allowfullscreen></iframe>
+</div>
+
+**Look for:**
+
+- The AI gets stuck on a bad habit: it loves crashing into walls. Nobody knows exactly why. Is it a mistake in the program? Does the AI not see enough? Is it being rewarded for the wrong thing?
+- Every test takes hours, so progress is slow and frustrating. Building an AI is rarely a straight path.
+- What finally helps is **making the problem simpler**. Then, at last, the AI beats its creator.
+
+Next, Yosh moves to a harder track and gives the AI a little more information about the road ahead. We skip this part.
+
+### Part 3: Strong at home, weaker away
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/Dw3BZ6O_8LY?start=535&end=757&rel=0" title="Video 2, part 3" loading="lazy" allowfullscreen></iframe>
+</div>
+
+**Look for:**
+
+- On the track it trained on, the AI is extremely consistent and beats Yosh by more than five seconds.
+- On tracks it has **never seen**, it makes more mistakes and sometimes gets completely confused.
+- Yosh asks a good question: does the AI really drive better, or does it just never make mistakes and never get tired?
+
+We skip the next part, which is about braking and drifting techniques specific to the game.
+
+### Part 4: The AI finds a loophole
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/Dw3BZ6O_8LY?start=933&end=1096&rel=0" title="Video 2, part 4" loading="lazy" allowfullscreen></iframe>
+</div>
+
+**Look for:** Yosh gives the AI bonus points for drifting, hoping it will learn a useful technique.
+Instead, the AI finds a sneaky way to collect the bonus at low speed, without driving well at all.
+An AI learns **exactly what you reward**, not what you meant. Yosh has to change the rule.
+
+### Part 5: The final duel
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/Dw3BZ6O_8LY?start=1147&end=1179&rel=0" title="Video 2, part 5" loading="lazy" allowfullscreen></iframe>
+</div>
+
+**Look for:** the AI wins, but Yosh is honest: better players could still beat it. "It beat me" is not the same as "it is the best".
+
+## Video 3: The real world record
+
+The third video leaves the test tracks behind. The AI takes on the most famous track in the game, A01, where millions of players have chased the world record for almost twenty years.
+
+### Part 1: The challenge
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/zFLQU70QstY?start=0&end=55&rel=0" title="Video 3, part 1" loading="lazy" allowfullscreen></iframe>
+</div>
+
+Next, the AI starts from scratch once more: random moves at first, points for progress, and slow improvement. You have seen this twice already, so we skip it.
+
+### Part 2: Rediscovering what experts know
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/zFLQU70QstY?start=154&end=589&rel=0" title="Video 3, part 2" loading="lazy" allowfullscreen></iframe>
+</div>
+
+**Look for:**
+
+- On its own, the AI rediscovers tricks that expert players took years to learn.
+- Then it gets stuck: one difficult trick is too rare and too precise to find alone.
+- A small hint from a human expert unlocks it, and the AI beats the human world record.
+
+Next, Yosh sets a new target: a "perfect run" that a group of players built over several years,
+using special tools to plan every move, frame by frame. No human could drive it by hand.
+He then spends a while on technical improvements to the AI, which we skip.
+
+### Part 3: The limits of the AI, and the blue-bug
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/zFLQU70QstY?start=1055&end=1575&rel=0" title="Video 3, part 3" loading="lazy" allowfullscreen></iframe>
+</div>
+
+This is the longest part, and the heart of the lesson. It tells one complete story, so watch it without skipping.
+
+**Look for:**
+
+- The AI cannot match the **creativity** behind the perfect run. To beat it, someone has to come up with something new.
+- An old idea that most players had given up on, the "blue-bug", and the few people who kept believing in it.
+- The decisive discovery comes from a **person** carefully looking at the results and zooming in: something nobody had ever noticed.
+- In the end, human and AI finish the record **together**.
+
+We skip a short part about how the community took the discovery further.
+
+### Part 4: The last word
+
+<div class="video-segment">
+<iframe src="https://www.youtube-nocookie.com/embed/zFLQU70QstY?start=1640&end=1675&rel=0" title="Video 3, part 4" loading="lazy" allowfullscreen></iframe>
+</div>
+
+**Look for:** the AI is "ahead of humans in precision, but definitely not in creativity".
+
+## What this has to do with pathology
+
+The three videos follow the same path as this course.
+
+1. **Learning.** The AI starts knowing nothing, needs a huge number of examples, and can learn things by heart instead of truly understanding them.
+   In lesson 1 you will train your first model on small images of lymph nodes, and you will see the same things happen.
+2. **Success in a controlled setting.** The AI shines on clean test tracks, and struggles on new ones. It also learns exactly what it is rewarded for, even when that is the wrong thing.
+   A model trained on slides from one laboratory can do well there and badly on slides from another laboratory. It can also take shortcuts, for example by noticing pen marks on the slide instead of the tumor.
+3. **The real world.** On a real track, the AI is more precise and more consistent than any human, but the new ideas come from people. The best result comes from working together.
+   This is what AI can be in pathology: a tool that works **beside** the pathologist, not instead of one.
+
+You will meet all of these ideas again, one by one, with slides instead of race tracks.
+
+## Now try it yourself
+
+No code yet. Just think like a pathologist.
+
+1. In two or three sentences: what does an AI "see" when it looks at a slide, compared with what you see at the microscope?
+2. Think of a situation in your daily practice where an AI could **learn something by heart** and fail on new cases. What would be the "new track"?
+3. Think of a **shortcut** an AI could take on slides: something it could learn instead of the actual diagnosis.
+4. Where in your work do you think a human will always be needed? Use the last video to explain why.
+
+Write your answers down and keep them. You will come back to them during the course. If you are learning with a group, discuss them together.
+
+When you are done, check yourself against the [checkpoint](checkpoint.md) for this lesson.
+
+## Credits
+
+The videos are by **Yosh** ([youtube.com/@yoshtm](https://www.youtube.com/@yoshtm)) and are embedded from YouTube. All rights belong to their creator.
+If you enjoy them, watch the full videos on his channel.
+
+1. [AI Learns to Drive From Scratch in Trackmania](https://www.youtube.com/watch?v=SX08NT55YhA)
+2. [Training an unbeatable AI in Trackmania](https://www.youtube.com/watch?v=Dw3BZ6O_8LY)
+3. [AI just Broke Trackmania's Greatest World Record](https://www.youtube.com/watch?v=zFLQU70QstY)

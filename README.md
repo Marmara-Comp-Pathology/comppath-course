@@ -22,6 +22,7 @@ Made by the Marmara Pathology Community.
 
 | # | Lesson | Status |
 |---|--------|--------|
+| 0 | [How machines learn](lessons/00-how-machines-learn/lesson.qmd) | ✅ ready |
 | 1 | [Your first model](lessons/01-first-model/lesson.ipynb) | ✅ ready |
 | 2 | [Inside a digital slide](lessons/02-inside-a-slide/lesson.ipynb) | 🚧 |
 | 3 | [Just enough Python](lessons/03-just-enough-python/lesson.ipynb) | 🚧 |
