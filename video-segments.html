@@ -1,0 +1,49 @@
+<!-- Video parts (lesson 0): when a part reaches its end time, cover YouTube's end screen with a clear
+     "end of this part" message, so learners do not think the video broke. Only acts on players whose
+     src has enablejsapi=1 and an end time. Included on every page by _quarto.yml (include-after-body). -->
+<script>
+(function () {
+  var frames = Array.prototype.slice.call(
+    document.querySelectorAll('iframe[src*="youtube-nocookie.com/embed/"][src*="enablejsapi=1"][src*="end="]'));
+  if (!frames.length) return;
+
+  function showEnd(frame, player, videoId, start, end) {
+    var box = frame.parentNode;
+    var cover = box.querySelector('.video-part-end');
+    if (!cover) {
+      cover = document.createElement('div');
+      cover.className = 'video-part-end';
+      cover.innerHTML =
+        '<p class="video-part-end-title">End of this part</p>' +
+        '<p>Continue reading below.</p>' +
+        '<button type="button" class="video-part-end-replay">Watch this part again</button>';
+      cover.querySelector('button').addEventListener('click', function () {
+        cover.hidden = true;
+        player.loadVideoById({ videoId: videoId, startSeconds: start, endSeconds: end });
+      });
+      box.appendChild(cover);
+    }
+    cover.hidden = false;
+  }
+
+  window.onYouTubeIframeAPIReady = function () {
+    frames.forEach(function (frame) {
+      var url = new URL(frame.src);
+      var videoId = url.pathname.split('/').pop();
+      var start = Number(url.searchParams.get('start') || 0);
+      var end = Number(url.searchParams.get('end'));
+      var player = new YT.Player(frame, {
+        events: {
+          onStateChange: function (event) {
+            if (event.data === YT.PlayerState.ENDED) showEnd(frame, player, videoId, start, end);
+          }
+        }
+      });
+    });
+  };
+
+  var api = document.createElement('script');
+  api.src = 'https://www.youtube.com/iframe_api';
+  document.head.appendChild(api);
+})();
+</script>

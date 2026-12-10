@@ -26,3 +26,55 @@ iframe[src*="youtube-nocookie.com/embed/"] {
 .cell[data-tags*="keep-output"] .cell-code {
   display: none;
 }
+
+/* Lesson 0 video parts: the box matches the player, so the "end of this part" cover sits exactly on it. */
+.video-segment {
+  position: relative;
+  max-width: 720px;
+  margin-bottom: 1rem;
+}
+
+.video-segment iframe {
+  display: block;
+}
+
+.video-part-end {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  background-color: #093c71;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+}
+
+.video-part-end[hidden] {
+  display: none;
+}
+
+.video-part-end p {
+  margin: 0;
+}
+
+.video-part-end-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.video-part-end-replay {
+  margin-top: 0.75rem;
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  border-radius: 4px;
+  padding: 0.35rem 0.9rem;
+  cursor: pointer;
+}
+
+.video-part-end-replay:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
