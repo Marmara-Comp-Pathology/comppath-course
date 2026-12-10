@@ -33,9 +33,13 @@
       var start = Number(url.searchParams.get('start') || 0);
       var end = Number(url.searchParams.get('end'));
       var player = new YT.Player(frame, {
+        // The players are youtube-nocookie.com embeds; the API must talk to that host, not youtube.com.
+        host: 'https://www.youtube-nocookie.com',
         events: {
           onStateChange: function (event) {
-            if (event.data === YT.PlayerState.ENDED) showEnd(frame, player, videoId, start, end);
+            var atEnd = event.data === YT.PlayerState.ENDED ||
+              (event.data === YT.PlayerState.PAUSED && player.getCurrentTime() >= end - 1);
+            if (atEnd) showEnd(frame, player, videoId, start, end);
           }
         }
       });
