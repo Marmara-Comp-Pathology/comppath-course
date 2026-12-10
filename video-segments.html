@@ -26,20 +26,30 @@
     cover.hidden = false;
   }
 
+  // The page's own iframes stay in place until the API is ready, so the videos work even if it never loads.
+  // Then each one is swapped for a player the API creates itself: an iframe that already loaded before the
+  // API arrived may never connect to it, and then no "ended" event reaches us.
   window.onYouTubeIframeAPIReady = function () {
     frames.forEach(function (frame) {
       var url = new URL(frame.src);
       var videoId = url.pathname.split('/').pop();
       var start = Number(url.searchParams.get('start') || 0);
       var end = Number(url.searchParams.get('end'));
-      var player = new YT.Player(frame, {
-        // The players are youtube-nocookie.com embeds; the API must talk to that host, not youtube.com.
+      var title = frame.title;
+      var slot = document.createElement('div');
+      frame.parentNode.replaceChild(slot, frame);
+      var player = new YT.Player(slot, {
         host: 'https://www.youtube-nocookie.com',
+        videoId: videoId,
+        width: 720,
+        height: 405,
+        playerVars: { start: start, end: end, rel: 0, playsinline: 1 },
         events: {
+          onReady: function () { player.getIframe().title = title; },
           onStateChange: function (event) {
             var atEnd = event.data === YT.PlayerState.ENDED ||
               (event.data === YT.PlayerState.PAUSED && player.getCurrentTime() >= end - 1);
-            if (atEnd) showEnd(frame, player, videoId, start, end);
+            if (atEnd) showEnd(player.getIframe(), player, videoId, start, end);
           }
         }
       });
