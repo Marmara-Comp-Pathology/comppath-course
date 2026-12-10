@@ -1,21 +1,17 @@
 ---
-title: "Lesson 0: How machines learn"
-subtitle: "Before we start: a racing game, three videos, and what they teach us about AI"
+title: "But wait: how do machines actually learn?"
+subtitle: "Let's start with a game, just like the AI did"
 ---
 
-Before we touch a single slide, let's watch a computer learn something from scratch.
+Many pathologists keep their distance from technology. They don't like computers much. What they want from their devices and software is that they... just work. But you are here. So, you want to learn "how". Let's start with something fun, then. We will watch how a machine learns in a fun way. With a game!
 
-The videos in this lesson are made by Yosh, who spent years teaching an AI to drive in the racing game Trackmania.
-You do not need to know anything about games, cars or computers. Just watch the AI try, fail, improve, and sometimes surprise its own creator.
-Almost everything you see here will come back later in the course, with slides instead of race tracks.
+We picked a few videos made by Yosh, who spent years teaching an AI to drive in the racing game Trackmania. We want you to focus on specific things, so we show only the parts that matter. You do not need to know anything about the game itself. Just watch the AI try, fail, improve, and sometimes surprise its own creator. Almost everything you see here will come back later in the course, with slides instead of race tracks.
 
-**What you need:** only this page. No account, no code, no installation.
+**What you need:** Nothing. Just enjoy the ride and feel the joy of teaching a machine to do, just anything.
 
-**Time:** about 40 minutes of video, plus a few minutes of reading between the parts.
+**Time:** about an hour.
 
-**How this page works:** we only show the parts of each video that matter for this course.
-Each player below starts and stops at the right moment. You do not need to watch the full videos.
-Between the parts, a short note tells you what you skipped and what to look for next.
+**How this page works:** Each player below starts and stops at the right moment. You do not need to watch the full videos. Between the parts, a short note tells you what you skipped and what to look for next.
 
 ## Video 1: Learning to drive from scratch
 
