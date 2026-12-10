@@ -13,7 +13,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-deploy   # renamed 2026-12 to get past a deploy GitHub left stuck in the old "pages" queue
   cancel-in-progress: false
 
 jobs:
