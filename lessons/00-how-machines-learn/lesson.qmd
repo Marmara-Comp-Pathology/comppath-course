@@ -25,8 +25,11 @@ The first video is our introduction. An AI starts without knowing anything and s
 <iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=0&end=125&rel=0&enablejsapi=1" title="Video 1, part 1" loading="lazy" allowfullscreen></iframe>
 </div>
 
-Next, Yosh describes a few ways of teaching the AI. We skip that part.
-All you need to know is that the AI collects **points** for going far and fast, and loses them for going the wrong way. Its only aim is to collect as many points as possible.
+Next, Yosh describes a few different methods of teaching the AI. We skip that part. All you need to know is that the AI collects **rewards** for going far and fast, and loses them for going the wrong way. Its only aim is to collect as many **rewards** as possible.
+
+> **Explained: reward**
+>
+> A reward is just a number the AI gets after each move: positive for progress, negative for mistakes. Nobody tells it how to drive. It tries actions, sees which ones earned more points, and slowly adjusts itself to repeat them. This way of learning from rewards is called **reinforcement learning**.
 
 ### Part 2: At the start, it knows nothing
 
