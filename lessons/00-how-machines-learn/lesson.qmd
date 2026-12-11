@@ -69,7 +69,7 @@ This is the most important part of the whole first video. Watch it carefully.
 > Generalization means doing well on new examples, not only on the ones used for training. It is the opposite of overfitting. An AI that generalizes well has learned the patterns, not the examples.
 
 <div class="video-segment">
-<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=483&end=806&rel=0&enablejsapi=1" title="Video 1, part 4" loading="lazy" allowfullscreen></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=483&end=808&rel=0&enablejsapi=1" title="Video 1, part 4" loading="lazy" allowfullscreen></iframe>
 </div>
 
 ### Part 5: A road it has never seen
