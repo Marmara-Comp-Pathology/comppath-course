@@ -45,6 +45,10 @@ We skip the next part, which explains the method in technical detail.
 
 **Look for:** after more than 20,000 attempts, the AI drives carefully but still falls. Learning takes a very large number of tries. Slow progress at the start is normal.
 
+> **Explained: exploration**
+>
+> Exploration is how often the AI makes a random move instead of the move it thinks is best. High exploration means a lot of randomness: the AI tries new things and discovers more, but drives worse. Low exploration means it mostly uses what it has already learned. Yosh starts at 90% and lowers it slowly as the AI gets better.
+
 <div class="video-segment">
 <iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=361&end=464&rel=0&enablejsapi=1" title="Video 1, part 3" loading="lazy" allowfullscreen></iframe>
 </div>
