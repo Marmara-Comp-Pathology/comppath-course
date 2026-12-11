@@ -31,7 +31,7 @@ Next, Yosh describes a few different methods of teaching the AI. We skip that pa
 >
 > A reward is just a number the AI gets after each move: positive for progress, negative for mistakes. Nobody tells it how to drive. It tries actions, sees which ones earned more points, and slowly adjusts itself to repeat them. This way of learning from rewards is called **reinforcement learning**.
 
-### Part 2: At the start, it knows nothing
+### Part 2: Everything starts with randomness
 
 **Look for:** the cars move completely at random. This is what an AI looks like before it has learned anything: its first answers are pure chance.
 
