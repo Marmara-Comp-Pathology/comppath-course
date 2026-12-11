@@ -55,14 +55,14 @@ We skip the next part, which explains the method in technical detail.
 
 ### Part 4: Learning by heart
 
-This is the most important part of the first video. Watch it carefully.
+This is the most important part of the whole first video. Watch it carefully.
 
 **Look for:**
 
-- The AI masters the first turns but gets lost on the long straight roads that come later. It practised the same first turns so often that it **learned them by heart**, and it cannot cope with something new. People who build AI call this *overfitting*.
+- The AI masters the first turns but gets lost on the long straight roads that come later. It practised the same first turns so often that it **learned them by heart**, and it cannot cope with something new. People who build AI call this **overfitting**.
 - The fix is **variety**: every attempt now starts at a random place on the track, so the AI meets many different situations.
-- Yosh starts testing the AI on a normal race that it **did not train on**. That is the only honest way to know if it really learned.
-- At the end, he drives the track himself to compare. The AI finishes, but a human is still faster.
+- Yosh starts testing the AI on a normal track that it **did not train on**. This is important. AI must be tested on samples it has never seen. The same is also true in pathology. That is the only honest way to know if the AI really learned.
+- At the end, he drives the track himself to compare. He uses himself as a human benchmark. The AI finishes, but a human is still faster.
 
 <div class="video-segment">
 <iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=483&end=800&rel=0&enablejsapi=1" title="Video 1, part 4" loading="lazy" allowfullscreen></iframe>
