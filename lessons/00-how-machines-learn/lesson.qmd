@@ -64,6 +64,10 @@ This is the most important part of the whole first video. Watch it carefully.
 - Yosh starts testing the AI on a normal track that it **did not train on**. This is important. AI must be tested on samples it has never seen. The same is also true in pathology. That is the only honest way to know if the AI really learned.
 - At the end, he drives the track himself to compare. He uses himself as a human benchmark. The AI finishes, but a human is still faster.
 
+> **Explained: generalization**
+>
+> Generalization means doing well on new examples, not only on the ones used for training. It is the opposite of overfitting. A resident who has only memorized the slides in an atlas struggles with a new case; one who has understood the patterns recognizes them anywhere. An AI that generalizes well has learned the patterns, not the examples.
+
 <div class="video-segment">
 <iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=483&end=800&rel=0&enablejsapi=1" title="Video 1, part 4" loading="lazy" allowfullscreen></iframe>
 </div>
