@@ -66,10 +66,10 @@ This is the most important part of the whole first video. Watch it carefully.
 
 > **Explained: generalization**
 >
-> Generalization means doing well on new examples, not only on the ones used for training. It is the opposite of overfitting. A resident who has only memorized the slides in an atlas struggles with a new case; one who has understood the patterns recognizes them anywhere. An AI that generalizes well has learned the patterns, not the examples.
+> Generalization means doing well on new examples, not only on the ones used for training. It is the opposite of overfitting. An AI that generalizes well has learned the patterns, not the examples.
 
 <div class="video-segment">
-<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=483&end=800&rel=0&enablejsapi=1" title="Video 1, part 4" loading="lazy" allowfullscreen></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=483&end=806&rel=0&enablejsapi=1" title="Video 1, part 4" loading="lazy" allowfullscreen></iframe>
 </div>
 
 ### Part 5: A road it has never seen
