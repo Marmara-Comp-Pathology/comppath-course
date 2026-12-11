@@ -74,7 +74,7 @@ This is the most important part of the whole first video. Watch it carefully.
 
 ### Part 5: A road it has never seen
 
-**Look for:** the AI can drive on grass and dirt, which it has never seen during training, because the shape of the road is familiar.
+**Look for:** the AI can drive on grass and dirt, which it has never seen during training. Even though they have different in-game parameters, the AI can drive because the shape of the road is familiar.
 
 <div class="video-segment">
 <iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=898&end=971&rel=0&enablejsapi=1" title="Video 1, part 5" loading="lazy" allowfullscreen></iframe>
