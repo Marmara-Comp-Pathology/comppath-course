@@ -46,7 +46,7 @@ We skip the next part, which explains the method in technical detail.
 **Look for:** after more than 20,000 attempts, the AI drives carefully but still falls. Learning takes a very large number of tries. Slow progress at the start is normal.
 
 <div class="video-segment">
-<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=391&end=464&rel=0&enablejsapi=1" title="Video 1, part 3" loading="lazy" allowfullscreen></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/SX08NT55YhA?start=361&end=464&rel=0&enablejsapi=1" title="Video 1, part 3" loading="lazy" allowfullscreen></iframe>
 </div>
 
 ### Part 4: Learning by heart
